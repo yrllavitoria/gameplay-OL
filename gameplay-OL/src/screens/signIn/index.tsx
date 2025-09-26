@@ -6,7 +6,7 @@ import { stylesSignIn } from './styles';
 export  function SignIn() {
   return (
     <View style={stylesSignIn.container}>
-      <Text>Essa tela é de entrada.</Text>
+      <Text>Digite alguma coisa</Text>
       <StatusBar style="auto" />
     </View>
   );
